@@ -1,0 +1,267 @@
+/**
+ * CF 7 Connector Sheet - Admin Styles
+ */
+
+/* Status Badges */
+.cf7cs-status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.cf7cs-status-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.cf7cs-status-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Settings Page */
+.cf7cs-settings-header {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 4px solid #2271b1;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+.cf7cs-settings-header h2 {
+    margin-top: 0;
+    color: #2271b1;
+}
+
+.cf7cs-settings-header ol {
+    margin-left: 20px;
+}
+
+.cf7cs-settings-header ol li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Info Box */
+.cf7cs-info-box {
+    background: #f0f6fc;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-left: 4px solid #0073aa;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+.cf7cs-info-box h3 {
+    margin-top: 0;
+    color: #0073aa;
+}
+
+.cf7cs-info-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Logs Page */
+.cf7cs-logs-header {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px 20px;
+    border-left: 4px solid #2271b1;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+.cf7cs-logs-header p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Table Styling */
+.wp-list-table.cf7cs-logs-table {
+    margin-top: 20px;
+}
+
+.wp-list-table th {
+    font-weight: 600;
+}
+
+.wp-list-table td {
+    vertical-align: middle;
+}
+
+/* Form Fields */
+.cf7cs-form-field {
+    margin-bottom: 20px;
+}
+
+.cf7cs-form-field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.cf7cs-form-field input[type="text"],
+.cf7cs-form-field input[type="url"],
+.cf7cs-form-field input[type="number"],
+.cf7cs-form-field select {
+    width: 100%;
+    max-width: 500px;
+}
+
+.cf7cs-form-field .description {
+    margin-top: 5px;
+    font-style: italic;
+    color: #666;
+}
+
+/* Buttons */
+.cf7cs-button-primary {
+    background-color: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+}
+
+.cf7cs-button-primary:hover {
+    background-color: #135e96;
+    border-color: #135e96;
+}
+
+.cf7cs-button-danger {
+    background-color: #dc3232;
+    border-color: #dc3232;
+    color: #fff;
+}
+
+.cf7cs-button-danger:hover {
+    background-color: #c62828;
+    border-color: #c62828;
+}
+
+/* Notices */
+.cf7cs-notice {
+    padding: 12px 15px;
+    margin: 15px 0;
+    border-left: 4px solid;
+    background: #fff;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.04);
+}
+
+.cf7cs-notice.notice-success {
+    border-left-color: #46b450;
+}
+
+.cf7cs-notice.notice-error {
+    border-left-color: #dc3232;
+}
+
+.cf7cs-notice.notice-warning {
+    border-left-color: #ffb900;
+}
+
+.cf7cs-notice.notice-info {
+    border-left-color: #0073aa;
+}
+
+/* Pagination */
+.tablenav-pages {
+    float: right;
+}
+
+.tablenav-pages a,
+.tablenav-pages span.current {
+    padding: 5px 10px;
+    margin: 0 2px;
+    border: 1px solid #ddd;
+    background: #fff;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.tablenav-pages span.current {
+    background: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+}
+
+.tablenav-pages a:hover {
+    background: #f0f0f0;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .cf7cs-logs-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .cf7cs-logs-header p {
+        margin-bottom: 10px;
+    }
+    
+    .wp-list-table td,
+    .wp-list-table th {
+        font-size: 12px;
+        padding: 8px;
+    }
+    
+    .cf7cs-status-badge {
+        font-size: 10px;
+        padding: 3px 8px;
+    }
+}
+
+/* Loading State */
+.cf7cs-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.cf7cs-loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #2271b1;
+    border-radius: 50%;
+    animation: cf7cs-spin 1s linear infinite;
+}
+
+@keyframes cf7cs-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Empty State */
+.cf7cs-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff;
+    border: 1px dashed #ddd;
+    border-radius: 4px;
+    margin: 20px 0;
+}
+
+.cf7cs-empty-state p {
+    color: #666;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.cf7cs-empty-state .dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    color: #ccc;
+}
